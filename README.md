@@ -5,29 +5,33 @@
 
 ## 설치
 
-1. 아래 Releases에서 `dunAuto-latest.apk` 또는 `dunAuto_v1.1.3.apk`를 받습니다.
+1. 아래 Releases에서 `dunAuto-latest.apk` 또는 `dunAuto_v1.1.4.apk`를 받습니다.
 2. 폰에서 파일을 열어 설치합니다. 처음 한 번은 출처를 알 수 없는 앱 설치를 허용해야 합니다.
 3. 개발자 옵션에서 무선 디버깅을 켜고, 앱 안내에 따라 6자리 페어링 코드를 한 번 입력합니다.
 4. 그 다음부터는 Wi-Fi가 연결되면 앱이 무선 디버깅과 서버를 다시 켭니다. 앱은 실행할 때 이 저장소의 최신 릴리스도 확인합니다.
 
 > v1.1.1부터 서명 키가 바뀌었습니다. 1.1.0이 이미 설치되어 있으면 앱을 삭제한 뒤 설치해 주세요. v1.1.1 이상은 그대로 덮어쓰기 업데이트됩니다.
 
+## v1.1.4 변경
+
+Android 17은 셸(uid 2000)의 통신사 설정 덮어쓰기를 막습니다(`overrideConfig cannot be invoked by shell`). 이제 APN 접근은 ① 셸 권한 위임 → ② **셸이 직접 실행하는 `content query/insert/update`** → ③ 통신사 인증서 순서로 시도하고, 각 단계가 거부되면 실제 사유를 진단 로그에 남깁니다. ③까지 막히면 `tether_dun_required=0`만 적용하고 설정 앱에서 `,dun`을 직접 넣도록 안내합니다.
+
 ## 파일
 
 | 파일 | 설명 |
 | --- | --- |
-| `dunAuto-latest.apk` | 최신 빌드 |
-| `dunAuto_v1.1.3.apk` | v1.1.3 고정 파일 |
+| `dunAuto-latest.apk` | 최신 빌드 (v1.1.4) |
+| `dunAuto_v1.1.4.apk` | v1.1.4 고정 파일 |
 
 ## 요구 사항
 
 - Android 13 이상, arm64 기기
 - 처음 한 번은 개발자 옵션과 무선 디버깅을 켜고 6자리 페어링 코드를 입력해야 합니다.
 
-## 무결성 확인 (v1.1.3)
+## 무결성 확인 (v1.1.4)
 
-`dunAuto_v1.1.3.apk`와 `dunAuto-latest.apk`는 같은 파일입니다.
+`dunAuto_v1.1.4.apk`와 `dunAuto-latest.apk`는 같은 파일입니다. 크기 9,227,092 bytes.
 
 ```
-SHA-256: 9cf3231454b50687a290c575fe2f475fc7da8749eea3d70412cbe03d015e2d90
+SHA-256: dabf1fafedf2af46f0c025eab3c8d803723e00aefb26fbb950b8cd0c6deea317
 ```
