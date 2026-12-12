@@ -5,27 +5,29 @@
 
 ## 설치
 
-1. 아래 Releases에서 `dunAuto-latest.apk` 또는 `dunAuto_v1.1.0.apk`를 받습니다.
+1. 아래 Releases에서 `dunAuto-latest.apk` 또는 `dunAuto_v1.1.1.apk`를 받습니다.
 2. 폰에서 파일을 열어 설치합니다. 처음 한 번은 출처를 알 수 없는 앱 설치를 허용해야 합니다.
 3. 개발자 옵션에서 무선 디버깅을 켜고, 앱 안내에 따라 6자리 페어링 코드를 한 번 입력합니다.
 4. 그 다음부터는 Wi-Fi가 연결되면 앱이 무선 디버깅과 서버를 다시 켭니다. 앱은 실행할 때 이 저장소의 최신 릴리스도 확인합니다.
+
+> v1.1.1부터 서명 키가 바뀌었습니다. 1.1.0이 이미 설치되어 있으면 앱을 삭제한 뒤 설치해 주세요.
 
 ## 파일
 
 | 파일 | 설명 |
 | --- | --- |
 | `dunAuto-latest.apk` | 최신 빌드 |
-| `dunAuto_v1.1.0.apk` | v1.1.0 고정 파일 |
+| `dunAuto_v1.1.1.apk` | v1.1.1 고정 파일 |
 
 ## 요구 사항
 
 - Android 13 이상, arm64 기기
 - 처음 한 번은 개발자 옵션과 무선 디버깅을 켜고 6자리 페어링 코드를 입력해야 합니다.
 
-## 무결성 확인 (v1.1.0)
+## 무결성 확인 (v1.1.1)
 
-`dunAuto_v1.1.0.apk`와 `dunAuto-latest.apk`는 같은 파일입니다.
+`dunAuto_v1.1.1.apk`와 `dunAuto-latest.apk`는 같은 파일입니다.
 
 ```
-SHA-256: 74c3f21e4015cf34770990a80e78839bc5d6b6868f9f3a63db5abe35c72acd59
+SHA-256: db9cdd28febddd92f0d0a1ee5d38ca8704c5d1f7591dff3ae0f4fd069bde065b
 ```
