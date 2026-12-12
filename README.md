@@ -16,3 +16,16 @@
 | --- | --- |
 | `dunAuto-latest.apk` | 최신 빌드 |
 | `dunAuto_v1.1.0.apk` | v1.1.0 고정 파일 |
+
+## 요구 사항
+
+- Android 13 이상, arm64 기기
+- 처음 한 번은 개발자 옵션과 무선 디버깅을 켜고 6자리 페어링 코드를 입력해야 합니다.
+
+## 무결성 확인 (v1.1.0)
+
+`dunAuto_v1.1.0.apk`와 `dunAuto-latest.apk`는 같은 파일입니다.
+
+```
+SHA-256: 74c3f21e4015cf34770990a80e78839bc5d6b6868f9f3a63db5abe35c72acd59
+```
