@@ -33,5 +33,5 @@ Android 17은 셸(uid 2000)의 통신사 설정 덮어쓰기를 막습니다(`ov
 `dunAuto_v1.1.4.apk`와 `dunAuto-latest.apk`는 같은 파일입니다. 크기 9,227,092 bytes.
 
 ```
-SHA-256: dabf1fafedf2af46f0c025eab3c8d803723e00aefb26fbb950b8cd0c6deea317
+SHA-256: 7c533cc5b6731ac3b915f1d4da99444d6e865b87b480eafec95f0f5b5775abb3
 ```
