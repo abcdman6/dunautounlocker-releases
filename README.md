@@ -41,5 +41,5 @@ APN에 dun이 실제로 들어가도록 쓰기 경로를 [DunUnlocker](https://g
 `dunAuto_v1.1.6.apk`와 `dunAuto-latest.apk`는 같은 파일입니다. 크기 9,222,996 bytes.
 
 ```
-SHA-256: 4c3b27056c64f12a3c9f40e0561ca469bded421c4b98914f1aef39a368bf87cf
+SHA-256: 4d811ed2751b838cb4b5d03de5cfe26e2718db7814c6bf2370283cfc53f60e70
 ```
