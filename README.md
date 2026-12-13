@@ -21,7 +21,7 @@
 - `새 APN`에서 이름·주소·유형 외에 **포트, MCC, MNC, APN 프로토콜, APN 로밍 프로토콜**을 확인·수정할 수 있습니다. 통신사 프리셋을 누르면 이 칸들이 모두 채워집니다(SKT 9093/`IP`, KT 9093/`IPV4V6`, LG U+ 9084/`IPV4V6`, MCC 450, MNC 05/06/08).
 - APN 행에 `port`도 함께 저장됩니다.
 - 셸이 APN 쓰기 권한을 갖지 않으면 위임·`content` 경로를 건너뛰고 통신사 인증서 경로로 바로 진행합니다([DunUnlocker](https://github.com/naijun0403/DunUnlocker)의 `usesCarrierPrivilegeMode`와 같은 판단).
-- 단위 테스트 83개 전부 통과(신규 `GateProbeTest`, `UiThreadProbeTest`).
+- 단위 테스트 87개 전부 통과(신규 `GateProbeTest`, `UiThreadProbeTest`, `ApnFormFieldsTest`).
 
 > APN 쓰기가 통신사에서 통과하는지는 이번 빌드에서 목록이 실제로 읽힌 뒤에 확인됩니다. 계속 안 되면 앱의 `진단 코드 복사`로 로그를 보내 주세요.
 
