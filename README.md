@@ -42,5 +42,5 @@
 `dunAuto_v1.1.7.apk`와 `dunAuto-latest.apk`는 같은 파일입니다. 크기 9,227,092 bytes.
 
 ```
-SHA-256: 1d0154c4943104db205ab98a8b5eda872d92ae0f519ca5d4f5fd29efbbba2a8f
+SHA-256: eb3b3da093dbf13a2cfcc7c50b39928b677c4e6b3477511dd10a48fc6964e873
 ```
