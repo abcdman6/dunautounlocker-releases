@@ -38,8 +38,8 @@ APN 화면을 참고 앱(DunUnlocker)처럼 카드형으로 새로 만들고, �
 
 ## 무결성 확인 (v1.1.9)
 
-`dunAuto_v1.1.9.apk`와 `dunAuto-latest.apk`는 같은 파일입니다. 크기 9,317,204 bytes.
+`dunAuto_v1.1.9.apk`와 `dunAuto-latest.apk`는 같은 파일입니다. 크기 9,321,300 bytes.
 
 ```
-SHA-256: 1ee0cad18abd83598810174631d5f337fd740bdc183cb20c091fd5c640dbbb34
+SHA-256: 49f465e0a8ce915c39262e1f5bd80dc58f8bb38784efd261180a06643feb2246
 ```
